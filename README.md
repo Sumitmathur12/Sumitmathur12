@@ -12,8 +12,7 @@
 
 ## 👨‍💻 About Me
 
-🎓 I'm a 2nd-year B.Tech CSE student at **G.B. Pant Engineering College, DSEU**  
-🎓 Also pursuing **BS in Data Science** from **IIT Madras**  
+🎓 I'm a 4th-year B.Tech CSE student at **G.B. Pant Engineering College, DSEU**    
 🌱 I’m passionate about crafting beautiful, fast, and scalable web apps  
 👨‍🎨 I blend **design** & **logic** to build clean and creative user experiences  
 📈 Constantly improving, experimenting, and exploring the full-stack space
